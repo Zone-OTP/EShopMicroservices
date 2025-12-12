@@ -11,7 +11,7 @@ var asembly = typeof(Program).Assembly;
 builder.Services.AddMediatR(config =>
 {
     config.RegisterServicesFromAssembly(asembly);
-    config.AddOpenBehavior(typeof(ValidationBehaviorM<,>));
+    config.AddOpenBehavior(typeof(ValidationBehavior<,>));
     config.AddOpenBehavior(typeof(LoggingBehavior<,>));
 
 });
