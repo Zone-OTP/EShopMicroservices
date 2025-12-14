@@ -21,7 +21,7 @@ namespace BasketAPI.Basket.StoreBasket
               .Produces<StoreBasketResponse>(StatusCodes.Status201Created)
               .ProducesProblem(StatusCodes.Status400BadRequest)
               .WithSummary("Created Basket")
-              .WithDescription("Created Basket"); ;
+              .WithDescription("Created Basket");
 
         }
     }

@@ -1,5 +1,9 @@
 <Solution>
+  <Folder Name="/ApiGateways/">
+    <Project Path="../ApiGateways/YarpApiGateway/YarpApiGateway.csproj" Id="49671758-d423-4dac-875d-70ec2c85aa84" />
+  </Folder>
   <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/BuildingBlocks.Messaging/BuildingBlocks.Messaging.csproj" Id="0868e2cd-30bf-4130-a76a-826a58ab2a07" />
     <Project Path="BuildingBlocks/BuildingBlocks/BuildingBlocks.csproj" Id="2de3ef3a-e4df-406f-b59c-0dedbe814e4f" />
   </Folder>
   <Folder Name="/Services/" />

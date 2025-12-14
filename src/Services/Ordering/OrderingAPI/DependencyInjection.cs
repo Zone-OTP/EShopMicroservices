@@ -12,7 +12,7 @@ namespace OrderingAPI
             services.AddCarter();
             services.AddExceptionHandler<CustumExceptionHandler>();
             services.AddHealthChecks().AddSqlServer(configuration.GetConnectionString("Database")!);
-
+            
             return services;
         }
 
