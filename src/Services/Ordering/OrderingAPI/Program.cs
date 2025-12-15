@@ -8,7 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 //config services
 
 builder.Services
-    .AddApplicationServices()
+    .AddApplicationServices(builder.Configuration)
     .AddInfrastructureServices(builder.Configuration)
     .AddApiServices(builder.Configuration);
 
@@ -18,6 +18,8 @@ builder.Services
 var app = builder.Build();
 
 //config pipeline
+app.UseApiServices();
+
 if (app.Environment.IsDevelopment()) 
 {
 

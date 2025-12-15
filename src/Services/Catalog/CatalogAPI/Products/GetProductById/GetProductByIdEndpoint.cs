@@ -3,7 +3,7 @@ using CatalogAPI.Products.GetProducts;
 
 namespace CatalogAPI.Products.GetProductById
 {
-    public record GetRecordByIdResponse(Product Product);
+    public record GetProductByIdResponse(Product Product);
     public class GetProductByIdEndPointEndpoint : ICarterModule
     {
         public void AddRoutes(IEndpointRouteBuilder app)
@@ -13,7 +13,7 @@ namespace CatalogAPI.Products.GetProductById
 
                 var result = await sender.Send(new GetProductByIdQuery(id));
 
-                var response = result.Adapt<GetRecordByIdResponse>();
+                var response = result.Adapt<GetProductByIdResponse>();
 
 
                 return Results.Ok(response);
