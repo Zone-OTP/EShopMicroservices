@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/ApiGateways/">
-    <Project Path="../ApiGateways/YarpApiGateway/YarpApiGateway.csproj" Id="49671758-d423-4dac-875d-70ec2c85aa84" />
+    <Project Path="ApiGateways/YarpApiGateway/YarpApiGateway.csproj" />
   </Folder>
   <Folder Name="/BuildingBlocks/">
     <Project Path="BuildingBlocks/BuildingBlocks.Messaging/BuildingBlocks.Messaging.csproj" Id="0868e2cd-30bf-4130-a76a-826a58ab2a07" />
@@ -21,6 +21,9 @@
     <Project Path="Services/Ordering/Ordering.Domain/Ordering.Domain.csproj" Id="1f10ad1b-656e-440e-a6f9-4111b850a909" />
     <Project Path="Services/Ordering/Ordering.Infrastructure/Ordering.Infrastructure.csproj" Id="7b3b69f0-8bf1-4d69-8edd-c1a2144dfa43" />
     <Project Path="Services/Ordering/OrderingAPI/OrderingAPI.csproj" Id="5ed4f648-4d26-4ba6-bd57-c29462e63642" />
+  </Folder>
+  <Folder Name="/WebApps/">
+    <Project Path="WebApps/Shopping.Web/Shopping.Web.csproj" Id="d709dafc-afda-4085-a8d0-1e7c13a48fa5" />
   </Folder>
   <Project Path="docker-compose.dcproj">
     <Build />

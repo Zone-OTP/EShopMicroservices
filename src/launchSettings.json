@@ -7,7 +7,9 @@
         "catalogapi": "StartDebugging",
         "basketapi": "StartDebugging",
         "discount.grpc": "StartDebugging",
-        "orderingapi": "StartDebugging"
+        "orderingapi": "StartDebugging",
+        "yarpapigateway": "StartDebugging",
+        "shopping.web": "StartDebugging"
       }
     }
   }
